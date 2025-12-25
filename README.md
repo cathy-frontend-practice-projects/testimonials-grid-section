@@ -26,6 +26,11 @@ Users should be able to:
 
 ![](screenshot/image.png)
 
+### Links
+
+- Solution URL: [GitHub Repository](https://github.com/cathy-frontend-practice-projects/testimonials-grid-section)
+- Live Site URL: [Not yet deployed]
+
 ## My process
 
 ### Built with
