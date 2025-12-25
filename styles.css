@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@500;600&display=swap');
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+body {
+    font-family: 'Barlow Semi Condensed', sans-serif;
+    background-color: hsl(210, 46%, 95%);
+    font-size: 13px;
+    color: hsl(231, 19%, 18%);
+    line-height: 1.7;
+}
+
+.testimonials {
+    max-width: 1440px;
+    margin: 100px auto;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+.card:nth-of-type(1) {
+    grid-column: 1 / 3;
+}
+
+.card:nth-of-type(3) {
+    grid-column: 4 / 5;
+    grid-row: 1 / 3;
+}
+
+.card:nth-of-type(5) {
+    grid-column: 2 / 4;
+    grid-row: 2 / 3;
+}
+
+.card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 30px;
+    box-shadow: 0 10px 15px rgba(0, 0, 0, 0.3);
+    margin-bottom: 30px;
+}
+
+.card_lead {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+.card_quote {
+    opacity: 70%;
+}
+
+.card_image {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    border: 2px solid hsl(263, 55%, 52%)
+}
+
+.card-bg-purple {
+    background-color: hsl(263, 55%, 52%);
+    color: white;
+    background-image: url('../images/bg-pattern-quotation.svg');
+    background-repeat: no-repeat;
+    background-position: top right;
+    background-size: auto;
+}
+
+.card-bg-gray {
+    background-color: hsl(217, 19%, 35%);
+    color: white;
+}
+
+.card-bg-darkblue {
+    background-color: hsl(204, 80%, 53%);
+    color: white;
+}
+
+@media (max-width: 768px) {
+    .testimonials {
+        grid-template-columns: 1fr;
+    }
+
+    .card:nth-of-type(1),
+    .card:nth-of-type(3),
+    .card:nth-of-type(5) {
+        grid-column: auto;
+        grid-row: auto;
+    }
+}
